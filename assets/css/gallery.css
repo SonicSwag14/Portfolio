@@ -32,3 +32,6 @@ header {
 }
 
 /* No additional CSS needed as it's included in the HTML file */
+.gallery figure { margin: 0; text-align: center; }
+.gallery img { height: 260px; object-fit: contain; background: rgba(255,255,255,0.06); image-rendering: auto; }
+.gallery figcaption { font-size: 0.85em; opacity: 0.85; padding-top: 6px; }

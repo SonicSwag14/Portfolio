@@ -3959,3 +3959,7 @@ input, select, textarea {
 #main iframe { max-width: 100%; }
 .spotlights > section { display: block; }
 .spotlights > section > .content { width: 100%; max-width: 65em; margin: 0 auto; }
+.spotlights > section:nth-child(2n) { flex-direction: column !important; }
+.spotlights > section { flex-direction: column !important; align-items: center !important; }
+.spotlights > section > .content { width: 100% !important; }
+.spotlights > section > .content > .inner { max-width: 65em; margin: 0 auto; }

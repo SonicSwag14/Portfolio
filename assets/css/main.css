@@ -3953,3 +3953,9 @@ input, select, textarea {
 /* Logo contrast fix */
 #header .logo strong { background-color: transparent !important; color: inherit !important; }
 #header.alt .logo, #header .logo { color: #ffffff; text-shadow: 0 1px 4px rgba(0,0,0,0.45); }
+
+/* Projects page alignment */
+#main > section > .inner { max-width: 65em; margin: 0 auto; }
+#main iframe { max-width: 100%; }
+.spotlights > section { display: block; }
+.spotlights > section > .content { width: 100%; max-width: 65em; margin: 0 auto; }

@@ -60,7 +60,7 @@
 						<!-- One -->
 							<section id="one">
 								<div class="inner">
-										<p>This game is in progress and is scheduled for release in 2026!</p>
+										<p>Chapter 1 is out now — released in May 2026 on itch.io!</p>
 										
 										<p>The game follows Aya and her adventure through time to retrieve her stolen research on time magic as well as the mysterious Chronosphere, a device capable of bending reality itself.</p>
 										
@@ -96,7 +96,7 @@
 							    <div class="inner">
 							      <header style="margin-bottom: 10px;">
 							        <h3 style="margin: 0;">Screenshots</h3>
-							        <p style="margin: 5px 0;">Here are some screenshots from the current prototype build</p>
+							        <p style="margin: 5px 0;">Here are some screenshots from Chapter 1</p>
 							      </header>
 							    </div>
 							  </div>
@@ -136,43 +136,58 @@
 								<img alt="Screenshot (11)" src="images/Screenshot (11).png"/>
 							  </div>
 							
-							  <!-- Overlay Popup -->
-							  <div id="overlay" style="
-							    display: none;
-							    position: fixed;
-							    top: 0; left: 0;
-							    width: 100%; height: 100%;
-							    background: rgba(0,0,0,0.8);
-							    justify-content: center;
-							    align-items: center;
-							    z-index: 9999;">
-							    <img id="overlayImage" src="" alt="" style="max-width: 90%; max-height: 90%; border: 4px solid #fff;"/>
-							  </div>
 							</section>
 							
+
+
+						<!-- GAMEPLAY-VIDEO: unlisted YouTube silent playthrough embed goes here -->
+						<!-- Characters -->
+							<section id="characters" style="text-align: center; padding: 20px 0; margin-bottom: 10px;">
+							  <div class="content"><div class="inner">
+							    <header style="margin-bottom: 10px;">
+							      <h3 style="margin: 0;">Characters</h3>
+							      <p style="margin: 5px 0;">In-game character busts and expression variants. Click an image to view it larger.</p>
+							    </header>
+							  </div></div>
+							  <div class="gallery">
+								<img alt="Aya — character bust" title="Aya — character bust" src="images/CP_BustAya.png"/>
+								<img alt="Aya — expression variant" title="Aya — expression variant" src="images/CP_BustAyaExpressive.png"/>
+								<img alt="Aya — past outfit bust" title="Aya — past outfit bust" src="images/CP_BustAyaPast.png"/>
+								<img alt="Jean — character bust" title="Jean — character bust" src="images/CP_BustJean.png"/>
+								<img alt="Jean — determined expression" title="Jean — determined expression" src="images/CP_BustJeanDetermined.png"/>
+								<img alt="Jean — smiling expression" title="Jean — smiling expression" src="images/CP_BustJeanSmile.png"/>
+								<img alt="Mizuki — character bust" title="Mizuki — character bust" src="images/CP_BustMizuki.png"/>
+								<img alt="Nyx — character bust" title="Nyx — character bust" src="images/CP_BustNyx.png"/>
+								<img alt="Jarla — character bust" title="Jarla — character bust" src="images/CP_BustJarla.png"/>
+								<img alt="Jarla — wounded variant" title="Jarla — wounded variant" src="images/CP_BustJarlaWounded.png"/>
+							  </div>
+							</section>
+
+						<!-- Splash Screens -->
+							<section id="splash-screens" style="text-align: center; padding: 20px 0; margin-bottom: 10px;">
+							  <div class="content"><div class="inner">
+							    <header style="margin-bottom: 10px;">
+							      <h3 style="margin: 0;">Splash Screens</h3>
+							      <p style="margin: 5px 0;">Hand-drawn splash screen artwork used in the game.</p>
+							    </header>
+							  </div></div>
+							  <div class="gallery">
+								<img alt="Splash screen — owls over the world" title="Splash screen — owls over the world" src="images/CP_SplashOwls.jpg"/>
+								<img alt="Splash screen — moon and rabbit" title="Splash screen — moon and rabbit" src="images/CP_SplashMoonRabbit.jpg"/>
+								<img alt="Splash screen — spirits" title="Splash screen — spirits" src="images/CP_SplashSpirits.jpg"/>
+								<img alt="Splash screen — elemental symbols" title="Splash screen — elemental symbols" src="images/CP_SplashElements.jpg"/>
+							  </div>
+							</section>
+						<!-- Storyboard -->
+
 							<!-- Bootstrap & jQuery JS -->
 							<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
 							<script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
 							
-							<script>
-							  // Show overlay when any gallery image is clicked
-							  document.querySelectorAll(".gallery img").forEach(img => {
-							    img.addEventListener("click", () => {
-							      document.getElementById("overlayImage").src = img.src;
-							      document.getElementById("overlayImage").alt = img.alt;
-							      document.getElementById("overlay").style.display = "flex";
-							    });
-							  });
 							
-							  // Hide overlay when clicked
-							  document.getElementById("overlay").addEventListener("click", () => {
-							    document.getElementById("overlay").style.display = "none";
-							  });
-							</script>
-
 							<section>
-								<h3>Prototype Itch.io Link:</h3>
-								<iframe frameborder="0" src="https://itch.io/embed/4088645?bg_color=141414&amp;fg_color=a23fff&amp;link_color=4100ba&amp;border_color=5100bf" width="552" height="167"><a href="https://sonicswag14.itch.io/chronos-paradixium-prototype-ver-31">Chronos Paradixium - Chapter 1: Prototype Ver 3.1 by SonicSwag14</a></iframe>
+								<h3>Play Chapter 1 on itch.io:</h3>
+								<iframe frameborder="0" src="https://itch.io/embed/4499091?bg_color=141414&amp;fg_color=a23fff&amp;link_color=4100ba&amp;border_color=5100bf" width="552" height="167"><a href="https://sonicswag14.itch.io/chronos-paradixium-chapter-1">Chronos Paradixium: Chapter 1 by Azure Kitsune</a></iframe>
 								<ul class="actions">
 										<li><a href="https://www.youtube.com/watch?v=PsWchKVURyM" class="button next">Watch the Gameplay Demo Video!</a></li>
 									</ul>
@@ -233,42 +248,55 @@
 								  <img alt="CP_ModernConcept" src="images/CP_ModernConcept.jpg"/>
 								  <img alt="CP_PastConcept" src="images/CP_PastConcept.jpg"/>
 								  <img alt="CP_MagicCraftConcept" src="images/CP_MagicCraftConcept.jpg"/>
+								<img alt="Forest Wolf and Guard Dog enemy concepts" title="Forest Wolf and Guard Dog enemy concepts" src="images/CP_ForestWolfGuardDog.jpg"/>
+								<img alt="Past and present enemy counterparts: wolf and guard dog, bat and surveillance owl, snake and active wire drone" title="Past and present enemy counterparts: wolf and guard dog, bat and surveillance owl, snake and active wire drone" src="images/CP_EnemyPastPresent.jpg"/>
+								<img alt="Cyber Angel Wolf boss concept" title="Cyber Angel Wolf boss concept" src="images/CP_CyberAngelWolfBoss.jpg"/>
+								<img alt="Boss wolf concept sketch" title="Boss wolf concept sketch" src="images/CP_BossWolfSketch.jpg"/>
+								<img alt="Cyber wolf enemy concept sketch" title="Cyber wolf enemy concept sketch" src="images/CP_CyberWolfConcept.jpg"/>
+								<img alt="Wolf enemy concept sketches" title="Wolf enemy concept sketches" src="images/CP_WolfEnemySketches.jpg"/>
+								<img alt="Splash screen concept: balcony overlook" title="Splash screen concept: balcony overlook" src="images/CP_SplashScreenBalcony.jpg"/>
+								<img alt="Hooded character pencil concept" title="Hooded character pencil concept" src="images/CP_HoodedCharacterSketch.jpg"/>
+								<img alt="Magic circle and elemental symbol concepts" title="Magic circle and elemental symbol concepts" src="images/CP_MagicCircles.jpg"/>
+								<img alt="City environment concept" title="City environment concept" src="images/CP_CityEnvironment.jpg"/>
+								<img alt="Village and castle environment concept" title="Village and castle environment concept" src="images/CP_VillageEnvironment.jpg"/>
+								<img alt="Character sprite sheet" title="Character sprite sheet" src="images/CP_SpriteSheet.jpg"/>
+								<img alt="Rooka character concept" title="Rooka character concept" src="images/CP_Rooka.jpg"/>
+								<img alt="Mizuki chibi concept" title="Mizuki chibi concept" src="images/CP_MizukiChibi.jpg"/>
+								<img alt="Aya and Mizuki chibi concepts" title="Aya and Mizuki chibi concepts" src="images/CP_AyaMizukiChibi.jpg"/>
+								<img alt="Raizen chibi concept" title="Raizen chibi concept" src="images/CP_RaizenChibi.jpg"/>
+								<img alt="White fox character chibi concept" title="White fox character chibi concept" src="images/CP_WhiteFoxChibi.jpg"/>
 							  </div>
 							
-							  <!-- Overlay Popup -->
-							  <div id="overlay" style="
-							    display: none;
-							    position: fixed;
-							    top: 0; left: 0;
-							    width: 100%; height: 100%;
-							    background: rgba(0,0,0,0.8);
-							    justify-content: center;
-							    align-items: center;
-							    z-index: 9999;">
-							    <img id="overlayImage" src="" alt="" style="max-width: 90%; max-height: 90%; border: 4px solid #fff;"/>
+							</section>
+							<section id="storyboard" style="text-align: center; padding: 20px 0; margin-bottom: 10px;">
+							  <div class="content"><div class="inner">
+							    <header style="margin-bottom: 10px;">
+							      <h3 style="margin: 0;">Storyboard</h3>
+							      <p style="margin: 5px 0;">Chapter 1 storyboard pages, from the opening through to the end. Click a page to view it larger.</p>
+							    </header>
+							  </div></div>
+							  <div class="gallery">
+								<img alt="Chronos Paradixium Chapter 1 storyboard, page 1" title="Storyboard — page 1" src="images/CP_Storyboard1.jpg"/>
+								<img alt="Chronos Paradixium Chapter 1 storyboard, page 2" title="Storyboard — page 2" src="images/CP_Storyboard2.jpg"/>
+								<img alt="Chronos Paradixium Chapter 1 storyboard, page 3" title="Storyboard — page 3" src="images/CP_Storyboard3.jpg"/>
 							  </div>
 							</section>
 							
+
+
+						<!-- GAMEPLAY-VIDEO: unlisted YouTube silent playthrough embed goes here -->
+						<!-- Characters -->
+
+
+						<!-- Splash Screens -->
+
+						<!-- Storyboard -->
+
 							<!-- Bootstrap & jQuery JS -->
 							<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
 							<script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
 							
-							<script>
-							  // Show overlay when any gallery image is clicked
-							  document.querySelectorAll(".gallery img").forEach(img => {
-							    img.addEventListener("click", () => {
-							      document.getElementById("overlayImage").src = img.src;
-							      document.getElementById("overlayImage").alt = img.alt;
-							      document.getElementById("overlay").style.display = "flex";
-							    });
-							  });
-							
-							  // Hide overlay when clicked
-							  document.getElementById("overlay").addEventListener("click", () => {
-							    document.getElementById("overlay").style.display = "none";
-							  });
-							</script>
-						
+													
 					</div>
 
 				<!-- Contact -->
@@ -301,15 +329,15 @@
 									<div class="contact-method">
 										<span class="icon solid alt fa-envelope"></span>
 										<h3>Email</h3>
-										<a href="#">anaispiq14@gmail.com</a>
-										<a href="#">sonicswag14@gmail.com</a>
+										<a href="mailto:anaispiq14@gmail.com">anaispiq14@gmail.com</a>
+										<a href="mailto:sonicswag14@gmail.com">sonicswag14@gmail.com</a>
 									</div>
 								</section>
 								<section>
 									<div class="contact-method">
-										<span class="icon solid alt fa-phone"></span>
-										<h3>Phone</h3>
-										<span>(772) 418-7049</span>
+										<span class="icon brands alt fa-linkedin-in"></span>
+										<h3>LinkedIn</h3>
+										<a href="https://www.linkedin.com/in/anais-piquion-48709b20b/">Anais Piquion</a>
 									</div>
 								</section>
 								<section>
@@ -332,7 +360,7 @@
 								<li><a href="https://www.twitch.tv/sonicswag14_" class="icon brands alt fa-twitch"><span class="label">Twitch</span></a></li>
 								<li><a href="https://www.youtube.com/@SonicSwag14/videos" class="icon brands alt fa-youtube"><span class="label">YouTube</span></a></li>
 								<li><a href="https://github.com/SonicSwag14" class="icon brands alt fa-github"><span class="label">GitHub</span></a></li>
-								<li><a href="https://www.linkedin.com/in/anais-piquion" class="icon brands alt fa-linkedin-in"><span class="label">LinkedIn</span></a></li>
+								<li><a href="https://www.linkedin.com/in/anais-piquion-48709b20b/" class="icon brands alt fa-linkedin-in"><span class="label">LinkedIn</span></a></li>
 							</ul>
 							<ul class="copyright">
 								<li>&copy; AzureKitsune</li><li>Design: <a href="https://html5up.net">HTML5 UP</a></li>
@@ -351,7 +379,39 @@
 			<script src="assets/js/util.js"></script>
 			<script src="assets/js/main.js"></script>
 
-	</body>
+	
+<!-- Lightbox: full-size image popup -->
+<div id="lightbox" style="display:none;position:fixed;inset:0;background:rgba(10,12,20,0.94);z-index:10000;align-items:center;justify-content:center;flex-direction:column;">
+  <button id="lb-close" aria-label="Close" style="position:absolute;top:14px;right:20px;background:none;border:none;box-shadow:none;color:#fff;font-size:40px;cursor:pointer;line-height:1;width:52px;height:52px;padding:0;min-width:0;">&times;</button>
+  <button id="lb-prev" aria-label="Previous" style="position:absolute;left:10px;top:50%;transform:translateY(-50%);background:none;border:none;box-shadow:none;color:#fff;font-size:44px;cursor:pointer;width:52px;height:64px;padding:0;min-width:0;">&#8249;</button>
+  <button id="lb-next" aria-label="Next" style="position:absolute;right:10px;top:50%;transform:translateY(-50%);background:none;border:none;box-shadow:none;color:#fff;font-size:44px;cursor:pointer;width:52px;height:64px;padding:0;min-width:0;">&#8250;</button>
+  <img id="lb-img" src="" alt="" style="max-width:94vw;max-height:86vh;object-fit:contain;box-shadow:0 8px 40px rgba(0,0,0,0.6);"/>
+  <div id="lb-caption" style="color:#e8eaf2;margin-top:14px;font-size:15px;text-align:center;max-width:90vw;"></div>
+  <div id="lb-count" style="color:#9aa3b8;margin-top:4px;font-size:13px;"></div>
+</div>
+<script>
+(function(){
+  var imgs=Array.prototype.slice.call(document.querySelectorAll('.gallery img'));
+  if(!imgs.length) return;
+  var lb=document.getElementById('lightbox'), im=document.getElementById('lb-img'),
+      cap=document.getElementById('lb-caption'), cnt=document.getElementById('lb-count'), cur=0;
+  imgs.forEach(function(el,i){ el.style.cursor='zoom-in'; el.addEventListener('click',function(){open(i);}); });
+  function open(i){ cur=i; show(); lb.style.display='flex'; document.body.style.overflow='hidden'; }
+  function close(){ lb.style.display='none'; document.body.style.overflow=''; }
+  function show(){ var el=imgs[cur]; im.src=el.src; im.alt=el.alt||'';
+    cap.textContent=el.title||el.alt||''; cnt.textContent=(cur+1)+' / '+imgs.length; }
+  function step(d){ cur=(cur+d+imgs.length)%imgs.length; show(); }
+  document.getElementById('lb-close').addEventListener('click',close);
+  document.getElementById('lb-prev').addEventListener('click',function(e){e.stopPropagation();step(-1);});
+  document.getElementById('lb-next').addEventListener('click',function(e){e.stopPropagation();step(1);});
+  lb.addEventListener('click',function(e){ if(e.target===lb) close(); });
+  document.addEventListener('keydown',function(e){
+    if(lb.style.display!=='flex') return;
+    if(e.key==='Escape') close(); else if(e.key==='ArrowLeft') step(-1); else if(e.key==='ArrowRight') step(1);
+  });
+})();
+</script>
+</body>
 </html>
 
 

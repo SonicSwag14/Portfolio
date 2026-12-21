@@ -3950,3 +3950,6 @@ input, select, textarea {
 			opacity: 1;
 			visibility: visible;
 		}
+/* Logo contrast fix */
+#header .logo strong { background-color: transparent !important; color: inherit !important; }
+#header.alt .logo, #header .logo { color: #ffffff; text-shadow: 0 1px 4px rgba(0,0,0,0.45); }

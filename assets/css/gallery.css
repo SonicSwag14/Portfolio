@@ -23,3 +23,5 @@
 .gallery figcaption { font-size: 0.85em; opacity: 0.85; padding-top: 6px; }
 header.major { background: transparent !important; text-align: left; padding: 0; }
 .gallery { justify-content: center !important; }
+.gallery figure { width: 200px; flex: 0 0 200px; }
+.gallery figure img { width: 100%; }

@@ -3972,3 +3972,4 @@ ul.actions { margin-top: 1.5em; }
 #banner { z-index: 1; }
 #main img { display: block; margin-left: auto; margin-right: auto; max-width: 100%; }
 .gallery { justify-content: center; }
+#banner .image img { opacity: .35; }

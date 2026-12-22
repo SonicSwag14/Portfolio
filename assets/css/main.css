@@ -3995,3 +3995,5 @@ header.major, .card-carousel, .gallery { max-width: 100%; }
 #main .button { margin-bottom: 1.5em; }
 #header { height: 3.25em !important; line-height: 3.25em !important; overflow: visible !important; }
 #header .logo { line-height: 3.25em !important; }
+#main img { display: block; margin-left: auto !important; margin-right: auto !important; max-width: 100%; }
+.spotlights > section > .image { margin: 0 auto; }

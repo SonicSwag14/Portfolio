@@ -3999,3 +3999,4 @@ header.major, .card-carousel, .gallery { max-width: 100%; }
 .spotlights > section > .image { margin: 0 auto; }
 
 .tiles article.pink-tile:before { background-color: #e75480 !important; }
+.button { white-space: nowrap; }

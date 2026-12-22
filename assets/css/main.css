@@ -3974,3 +3974,20 @@ ul.actions { margin-top: 1.5em; }
 .gallery { justify-content: center; }
 #banner .image img { opacity: .35; }
 #banner.style2 { min-height: 0; padding: 4em 0 2em 0; }
+
+/* Mobile overflow guard (prepared 2026-12-21, not yet pushed) */
+iframe { max-width: 100%; }
+iframe[src*="youtube.com/embed"] { width: 560px; max-width: 100%; height: auto; aspect-ratio: 16 / 9; }
+@media screen and (max-width: 736px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; }
+  img { max-width: 100%; }
+}
+#main .inner, .spotlights > section > .content > .inner { max-width: min(65em, 100%); min-width: 0; box-sizing: border-box; }
+.spotlights > section, #main > section { min-width: 0; }
+.card-carousel img { max-width: calc(100vw - 9em) !important; height: auto !important; max-height: 420px; object-fit: contain; }
+.button { white-space: normal; }
+html, body { overflow-x: hidden; }
+.gallery-item img, .gallery img { max-width: 100% !important; }
+body .gallery { max-width: 100%; box-sizing: border-box; grid-template-columns: repeat(auto-fit, minmax(min(250px, 100%), 1fr)); }
+.inner { max-width: min(65em, 100%) !important; min-width: 0; box-sizing: border-box; }
+header.major, .card-carousel, .gallery { max-width: 100%; }

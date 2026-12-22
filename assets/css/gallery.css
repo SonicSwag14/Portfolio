@@ -25,3 +25,4 @@ header.major { background: transparent !important; text-align: left; padding: 0;
 .gallery { justify-content: center !important; }
 .gallery figure { width: 200px; flex: 0 0 200px; }
 .gallery figure img { width: 100%; }
+.gallery { grid-template-columns: repeat(auto-fill, minmax(200px, 200px)) !important; justify-content: center !important; }

@@ -3991,3 +3991,4 @@ html, body { overflow-x: hidden; }
 body .gallery { max-width: 100%; box-sizing: border-box; grid-template-columns: repeat(auto-fit, minmax(min(250px, 100%), 1fr)); }
 .inner { max-width: min(65em, 100%) !important; min-width: 0; box-sizing: border-box; }
 header.major, .card-carousel, .gallery { max-width: 100%; }
+#banner { padding-top: 3em; }

@@ -3993,3 +3993,5 @@ body .gallery { max-width: 100%; box-sizing: border-box; grid-template-columns: 
 header.major, .card-carousel, .gallery { max-width: 100%; }
 #banner { padding-top: 3em; }
 #main .button { margin-bottom: 1.5em; }
+#header { height: 3.25em !important; line-height: 3.25em !important; overflow: visible !important; }
+#header .logo { line-height: 3.25em !important; }

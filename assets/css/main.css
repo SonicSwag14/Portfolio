@@ -3997,3 +3997,5 @@ header.major, .card-carousel, .gallery { max-width: 100%; }
 #header .logo { line-height: 3.25em !important; }
 #main img { display: block; margin-left: auto !important; margin-right: auto !important; max-width: 100%; }
 .spotlights > section > .image { margin: 0 auto; }
+
+.tiles article.pink-tile:before { background-color: #e75480 !important; }

@@ -184,6 +184,9 @@
   });
 })();
 </script>
+<script>
+function cycleCard(btn,dir){var wrap=btn.closest('.card-carousel');var imgs=wrap.querySelectorAll('.card-slides img');var cur=0;imgs.forEach(function(im,i){if(im.style.display!=='none')cur=i;});imgs[cur].style.display='none';var next=(cur+dir+imgs.length)%imgs.length;imgs[next].style.display='block';wrap.querySelector('.card-count').textContent=(next+1)+' / '+imgs.length;}
+</script>
 </body>
 </html>
 

@@ -3992,3 +3992,4 @@ body .gallery { max-width: 100%; box-sizing: border-box; grid-template-columns: 
 .inner { max-width: min(65em, 100%) !important; min-width: 0; box-sizing: border-box; }
 header.major, .card-carousel, .gallery { max-width: 100%; }
 #banner { padding-top: 3em; }
+#main .button { margin-bottom: 1.5em; }
